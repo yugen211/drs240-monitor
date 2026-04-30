@@ -1,0 +1,14 @@
+{
+  "vin": 0.0,
+  "vout": 0.0,
+  "iout": 0.0,
+  "vbat": 0.0,
+  "ibat": 0.0,
+  "temp": 0.0,
+  "source": "Unknown",
+  "bat_state": "FLOAT / IDLE",
+  "faults": [
+    "No Data"
+  ],
+  "timestamp": "2026-04-30T13:35:20.814510"
+}
